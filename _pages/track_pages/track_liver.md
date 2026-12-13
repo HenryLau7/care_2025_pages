@@ -71,6 +71,8 @@ Segment the liver in multi-phase fibrosis, where **limited ground truth of Hepat
 
 **4) Data format:** The data are all in Nifty format. Each sample may randomly lack phases (except hepatobiliary phase), and the sequences have not applied pre-alignment through spatial registration.
 
+All data were collected with approval from the institutional review boards of the participating centers, were de-identified before release, and are provided for non-commercial research use under the data usage agreement signed at registration.
+
 ### Training set
 
 <div style="display: flex;">
